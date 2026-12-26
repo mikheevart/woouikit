@@ -1,0 +1,454 @@
+/*
+Theme Name: WooCommerce Style UIkit 3
+Author: MikheevArt
+Version: 1.0
+*/
+/* Черная панель навигации */
+.uk-navbar-container.opencart-nav {
+    background: #222222 !important;
+    background-image: linear-gradient(to bottom, #2c2c2c, #1a1a1a) !important;
+    border: 1px solid #111111;
+    border-radius: 4px;
+}
+
+.uk-navbar-container.opencart-nav .uk-navbar-nav > li > a,
+.uk-navbar-container.opencart-nav .uk-navbar-toggle {
+    color: #ffffff !important;
+    min-height: 45px;
+    text-transform: none;
+    font-size: 14px;
+}
+
+.uk-navbar-container.opencart-nav .uk-navbar-nav > li > a:hover,
+.uk-navbar-container.opencart-nav .uk-navbar-toggle:hover {
+    background-color: #333333;
+    color: #ffffff !important;
+}
+/* Внутренний отступ слева и справа для пунктов в черной полосе меню */
+.uk-navbar-container.opencart-nav .uk-navbar-left {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+/* Стилизация выпадающего списка сортировки под uk-select */
+.woocommerce-ordering select {
+    height: 36px;
+    padding: 0 30px 0 10px;
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    color: #333333;
+    font-size: 14px;
+}
+
+/* Стилизация пагинации WooCommerce под uk-pagination */
+.woocommerce-pagination ul.page-numbers {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    gap: 5px;
+}
+
+.woocommerce-pagination ul.page-numbers li a,
+.woocommerce-pagination ul.page-numbers li span {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #333333;
+}
+
+.woocommerce-pagination ul.page-numbers li span.current {
+    background-color: #222222;
+    color: #ffffff;
+    border-color: #222222;
+}
+/* =========================================
+   1. СТРАНИЦА КОРЗИНЫ (CART)
+   ========================================= */
+.woocommerce-cart-form table.shop_table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+.woocommerce-cart-form table.shop_table th {
+    text-align: left;
+    padding: 12px 10px;
+    border-bottom: 2px solid #e5e5e5;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #666;
+}
+
+.woocommerce-cart-form table.shop_table td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #e5e5e5;
+    vertical-align: middle;
+}
+
+.woocommerce-cart-form .product-thumbnail img {
+    max-width: 65px;
+    height: auto;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+}
+
+.woocommerce-cart-form .product-remove a.remove {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    line-height: 22px;
+    text-align: center;
+    border-radius: 50%;
+    background: #f0506e;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.woocommerce-cart-form .coupon {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.woocommerce-cart-form .coupon input.input-text {
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+}
+
+.cart_totals {
+    max-width: 450px;
+    margin-left: auto;
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 4px;
+    border: 1px solid #e5e5e5;
+}
+
+.cart_totals table {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.cart_totals th,
+.cart_totals td {
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: left;
+}
+
+/* =========================================
+   2. ОФОРМЛЕНИЕ ЗАКАЗА (CHECKOUT)
+   ========================================= */
+form.checkout.woocommerce-checkout {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 959px) {
+    form.checkout.woocommerce-checkout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.woocommerce-billing-fields__field-wrapper p.form-row,
+.woocommerce-shipping-fields__field-wrapper p.form-row,
+.woocommerce-additional-fields__field-wrapper p.form-row {
+    margin-bottom: 15px;
+}
+
+#order_review {
+    background: #f8f8f8;
+    padding: 25px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    align-self: start;
+}
+
+#order_review table.shop_table {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+}
+
+#order_review table.shop_table th,
+#order_review table.shop_table td {
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: left;
+}
+
+ul.wc_payment_methods {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+
+ul.wc_payment_methods li {
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   3. ЛИЧНЫЙ КАБИНЕТ / ПРОФИЛЬ (MY ACCOUNT)
+   ========================================= */
+.woocommerce-account .woocommerce {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* Убираем псевдоэлементы WooCommerce, которые ломают сетку */
+.woocommerce-account .woocommerce::before,
+.woocommerce-account .woocommerce::after {
+    display: none !important;
+}
+
+/* Левая колонка с меню */
+.woocommerce-MyAccount-navigation {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+/* Правая колонка с контентом */
+.woocommerce-MyAccount-content {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 767px) {
+    .woocommerce-MyAccount-navigation,
+    .woocommerce-MyAccount-content {
+        width: 100%;
+    }
+}
+
+.woocommerce-MyAccount-navigation ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.woocommerce-MyAccount-navigation ul li a {
+    display: block;
+    padding: 12px 15px;
+    color: #333333;
+    text-decoration: none;
+    border-bottom: 1px solid #e5e5e5;
+    background: #ffffff;
+    transition: background 0.2s;
+}
+
+.woocommerce-MyAccount-navigation ul li:last-child a {
+    border-bottom: none;
+}
+
+.woocommerce-MyAccount-navigation ul li a:hover {
+    background: #f8f8f8;
+}
+
+.woocommerce-MyAccount-navigation ul li.is-active a {
+    background: #222222;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   4. ОБЩИЕ КНОПКИ И УВЕДОМЛЕНИЯ WOOCOMMERCE
+   ========================================= */
+.woocommerce .button,
+.woocommerce button.button,
+.woocommerce a.button {
+    display: inline-block;
+    padding: 0 20px;
+    line-height: 38px;
+    background-color: #222222;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+
+.woocommerce .button:hover,
+.woocommerce button.button:hover,
+.woocommerce a.button:hover {
+    background-color: #383838;
+    color: #ffffff;
+}
+
+.woocommerce .button.alt,
+.woocommerce button.button.alt,
+.woocommerce a.button.alt {
+    background-color: #1e87f0; /* Основной акцентный цвет UIkit */
+    width: 100%;
+    font-weight: bold;
+}
+
+.woocommerce .button.alt:hover {
+    background-color: #0f7ae5;
+}
+
+.woocommerce-message,
+.woocommerce-info,
+.woocommerce-error {
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    list-style: none;
+    background: #f8f8f8;
+    border-left: 4px solid #1e87f0;
+}
+
+.woocommerce-error {
+    border-left-color: #f0506e;
+    background: #fef4f6;
+}
+/* 1. Кнопка "Купить" на странице товара в один ряд с количеством */
+form.cart .single_add_to_cart_button.button.alt {
+    width: auto !important;
+    min-width: 180px;
+    margin: 0 !important;
+    height: 40px;
+    line-height: 40px;
+}
+
+/* Выравниваем высоту кнопок - и + с кнопкой Купить */
+form.cart .quantity .qty-btn,
+form.cart .quantity input.qty {
+    height: 40px;
+}
+
+/* 2. Плотный зелёный фон для всплывающего уведомления UIkit */
+.uk-notification-message-success {
+    background-color: #32d296 !important;
+    color: #ffffff !important;
+    border-radius: 4px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.uk-notification-message-success a {
+    color: #ffffff !important;
+    text-decoration: underline !important;
+}
+/* 1. Выравниваем кнопки "-" и "+" строго по центру и по одной высоте */
+form.cart .quantity {
+    display: inline-flex !important;
+    align-items: center !important;
+    margin: 0 !important;
+}
+
+form.cart .quantity .qty-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 40px !important;
+    width: 40px !important;
+    padding: 0 !important;
+    line-height: 1 !important;
+}
+
+form.cart .quantity input.qty {
+    height: 40px !important;
+    margin: 0 !important;
+    padding: 0 5px !important;
+}
+
+/* 2. Выравниваем кнопку "КУПИТЬ" в одну линию с блоком количества */
+form.cart {
+    display: flex !important;
+    align-items: center !important;
+    gap: 15px !important;
+}
+
+form.cart .single_add_to_cart_button.button.alt {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 40px !important;
+    padding: 0 25px !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+}
+
+/* 3. Скрываем стандартную плашку уведомления WooCommerce на странице товара (чтобы не дублировать UIkit Notification) */
+.single-product .woocommerce-notices-wrapper .woocommerce-message {
+    display: none !important;
+}
+/* Ограничиваем ширину единственной карточки товара в сетке, если она не внутри uk-grid */
+.woocommerce ul.products {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 25px !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.woocommerce ul.products::before,
+.woocommerce ul.products::after {
+    display: none !important;
+}
+
+@media (max-width: 959px) {
+    .woocommerce ul.products {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+@media (max-width: 639px) {
+    .woocommerce ul.products {
+        grid-template-columns: 1fr !important;
+    }
+}
+/* Выравниваем группу кнопок в подвале карточки товара по одной высоте */
+.uk-card-footer .uk-button-group {
+    display: flex !important;
+    align-items: stretch !important;
+    width: 100% !important;
+}
+
+/* Кнопка "В корзину" */
+.uk-card-footer .uk-button-group a.button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    height: 42px !important;
+    line-height: 1 !important;
+    padding: 0 12px !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    font-size: 13px !important;
+    white-space: nowrap !important;
+}
+
+/* Кнопки "Избранное" и "Сравнить" */
+.uk-card-footer .uk-button-group button.js-toggle-wc-list {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 42px !important;
+    width: 42px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    flex-shrink: 0 !important;
+}
+
